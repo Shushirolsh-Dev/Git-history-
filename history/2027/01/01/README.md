@@ -2,7 +2,7 @@
 
 Account: **@Shushirolsh-Dev**
 
-**18 authored commit(s)**
+**25 authored commit(s)**
 
 ## Initialize I-am-jobless opportunity radar
 
@@ -111,3 +111,45 @@ Account: **@Shushirolsh-Dev**
 - Repository: [Shushirolsh-Dev/I-am-jobless](https://github.com/Shushirolsh-Dev/I-am-jobless)
 - Commit: [66b88e7](https://github.com/Shushirolsh-Dev/I-am-jobless/commit/66b88e7a95d5aca29bdcb2d3e04354b6e40299ad)
 - Authored at: 2027-01-01T17:41:52Z
+
+## Replace jobless UI with full Litheral portfolio source
+
+- Repository: [Shushirolsh-Dev/I-am-jobless](https://github.com/Shushirolsh-Dev/I-am-jobless)
+- Commit: [cd381c0](https://github.com/Shushirolsh-Dev/I-am-jobless/commit/cd381c061c9bf3e75007113273ed84c66d8fb68a)
+- Authored at: 2027-01-01T23:13:05Z
+
+## Render Litheral portfolio as the home page
+
+- Repository: [Shushirolsh-Dev/I-am-jobless](https://github.com/Shushirolsh-Dev/I-am-jobless)
+- Commit: [93212f4](https://github.com/Shushirolsh-Dev/I-am-jobless/commit/93212f4087bf62dd61f7dcdeecd23148fe8822ca)
+- Authored at: 2027-01-01T23:13:07Z
+
+## Update metadata for Litheral portfolio
+
+- Repository: [Shushirolsh-Dev/I-am-jobless](https://github.com/Shushirolsh-Dev/I-am-jobless)
+- Commit: [2a425e3](https://github.com/Shushirolsh-Dev/I-am-jobless/commit/2a425e3fc8b57e6a9829a1332379377c5044c1f5)
+- Authored at: 2027-01-01T23:13:08Z
+
+## Replace job-search styling with Litheral portfolio styling
+
+- Repository: [Shushirolsh-Dev/I-am-jobless](https://github.com/Shushirolsh-Dev/I-am-jobless)
+- Commit: [183b6e8](https://github.com/Shushirolsh-Dev/I-am-jobless/commit/183b6e8a5c5409e55da28fc2ff83d9096cf1588d)
+- Authored at: 2027-01-01T23:13:10Z
+
+## Add Tailwind CSS for the Litheral page
+
+- Repository: [Shushirolsh-Dev/I-am-jobless](https://github.com/Shushirolsh-Dev/I-am-jobless)
+- Commit: [cdf6df3](https://github.com/Shushirolsh-Dev/I-am-jobless/commit/cdf6df35ec5b1d030dd3ca8d3c9f6eafa8e66ed7)
+- Authored at: 2027-01-01T23:13:12Z
+
+## Configure Tailwind CSS PostCSS plugin
+
+- Repository: [Shushirolsh-Dev/I-am-jobless](https://github.com/Shushirolsh-Dev/I-am-jobless)
+- Commit: [ec7812a](https://github.com/Shushirolsh-Dev/I-am-jobless/commit/ec7812a2b996d2b3ea91565edba8129e46b0cac2)
+- Authored at: 2027-01-01T23:13:14Z
+
+## Fix React element type for Next production build
+
+- Repository: [Shushirolsh-Dev/I-am-jobless](https://github.com/Shushirolsh-Dev/I-am-jobless)
+- Commit: [6a10374](https://github.com/Shushirolsh-Dev/I-am-jobless/commit/6a103743db1a6d8f01228aa1b4b5cb5509a55942)
+- Authored at: 2027-01-01T23:13:46Z
